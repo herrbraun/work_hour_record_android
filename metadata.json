@@ -1,0 +1,6 @@
+{
+  "name": "工时计算器",
+  "description": "一款简洁凝练的工时计算器，支持自动识别上下午、设置默认工时及刷新周期、快捷记录并可调整确认单次工时。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
